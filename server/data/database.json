@@ -1,6 +1,32 @@
 {
   "projects": [
     {
+      "id": "proj_1797769136868_ee150",
+      "title": "Bappa Reception - Wedding",
+      "clientName": "Bappa Reception",
+      "clientEmail": "",
+      "eventDate": "2026-12-20",
+      "shootType": "Wedding",
+      "notes": "",
+      "token": "gallery_x5a1vdk96wqij6e6",
+      "aliases": [],
+      "status": "draft",
+      "images": [],
+      "masterFolderPath": "",
+      "outputFolderPath": "",
+      "gdrive": {
+        "uploaded": false,
+        "folderId": null,
+        "folderUrl": null,
+        "syncedCount": 0,
+        "syncedAt": null
+      },
+      "submittedAt": null,
+      "submissionNotes": "",
+      "createdAt": "2026-12-20T12:18:56.868Z",
+      "updatedAt": "2026-12-20T12:18:56.868Z"
+    },
+    {
       "id": "proj_1793881089679_5i2c0",
       "title": "Sudip Reception - Wedding",
       "clientName": "Sudip Reception",
