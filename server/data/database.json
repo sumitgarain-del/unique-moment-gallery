@@ -10,7 +10,7 @@
       "notes": "",
       "token": "gallery_x5a1vdk96wqij6e6",
       "aliases": [],
-      "status": "uploaded",
+      "status": "submitted",
       "images": [
         {
           "id": "80b22ce6-6dd1-4de7-90ed-ac5da225c86e",
@@ -5099,10 +5099,10 @@
         "syncedAt": "2026-12-20T12:26:06.909Z",
         "mode": "live"
       },
-      "submittedAt": null,
+      "submittedAt": "2026-12-22T13:19:26.061Z",
       "submissionNotes": "",
       "createdAt": "2026-12-20T12:18:56.868Z",
-      "updatedAt": "2026-12-22T13:18:35.927Z"
+      "updatedAt": "2026-12-22T13:19:16.826Z"
     },
     {
       "id": "proj_1793504697619_fgioz",
