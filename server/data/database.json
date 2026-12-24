@@ -1,6 +1,32 @@
 {
   "projects": [
     {
+      "id": "proj_1798114491478_a0vyi",
+      "title": "Bappa_Aashorbadi - Wedding",
+      "clientName": "Bappa_Aashorbadi",
+      "clientEmail": "",
+      "eventDate": "2026-12-24",
+      "shootType": "Wedding",
+      "notes": "",
+      "token": "gallery_pq7aub77pa4ytr3t",
+      "aliases": [],
+      "status": "draft",
+      "images": [],
+      "masterFolderPath": "",
+      "outputFolderPath": "",
+      "gdrive": {
+        "uploaded": false,
+        "folderId": null,
+        "folderUrl": null,
+        "syncedCount": 0,
+        "syncedAt": null
+      },
+      "submittedAt": null,
+      "submissionNotes": "",
+      "createdAt": "2026-12-24T12:14:51.478Z",
+      "updatedAt": "2026-12-24T12:14:51.478Z"
+    },
+    {
       "id": "proj_1797769136868_ee150",
       "title": "Bappa Reception - Wedding",
       "clientName": "Bappa Reception",
