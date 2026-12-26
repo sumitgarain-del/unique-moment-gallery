@@ -336,11 +336,13 @@
           "width": 1920,
           "height": 1280,
           "format": "webp",
-          "status": "unreviewed",
+          "status": "selected",
           "comment": "",
           "uploadedAt": "2026-12-24T12:15:34.107Z",
           "gdriveId": "1hx5ZvaENP15YccxYtZyHGaOqJ_XjNpU-",
-          "gdriveViewUrl": "https://drive.google.com/file/d/1hx5ZvaENP15YccxYtZyHGaOqJ_XjNpU-/view?usp=drivesdk"
+          "gdriveViewUrl": "https://drive.google.com/file/d/1hx5ZvaENP15YccxYtZyHGaOqJ_XjNpU-/view?usp=drivesdk",
+          "lastVotedAt": "2026-12-26T13:19:02.965Z",
+          "lastModifiedBy": "Client"
         },
         {
           "id": "eeccd593-a51f-4265-9132-0bbf66518c31",
@@ -2524,7 +2526,7 @@
       "submittedAt": null,
       "submissionNotes": "",
       "createdAt": "2026-12-24T12:14:51.478Z",
-      "updatedAt": "2026-12-26T13:18:31.012Z"
+      "updatedAt": "2026-12-26T13:19:02.965Z"
     },
     {
       "id": "proj_1797769136868_ee150",
